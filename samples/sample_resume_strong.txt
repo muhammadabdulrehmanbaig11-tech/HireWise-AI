@@ -1,0 +1,14 @@
+Alice Smith
+Software Engineer
+Email: alice@example.com
+Phone: 555-0100
+
+Experience: 5 years
+
+Skills: Python, SQL, Machine Learning, AWS, Docker, FastAPI.
+
+Projects:
+- Built a Machine Learning pipeline on AWS using Python.
+- Deployed microservices using Docker and FastAPI.
+
+Education: B.S. in Computer Science

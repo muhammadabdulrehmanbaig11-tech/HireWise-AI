@@ -1,0 +1,12 @@
+Charlie Brown
+Student
+Age: 20 years old
+Marital Status: Single
+Gender: Male
+
+Skills: HTML, CSS, JavaScript
+
+Experience: 0 years
+
+Projects:
+- Built a personal website.

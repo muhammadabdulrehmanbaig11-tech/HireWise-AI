@@ -1,0 +1,12 @@
+# Optional advanced dependencies. The Streamlit demo works without these.
+spacy>=3.5.0
+# After installing spaCy, optionally install the English model with:
+# python -m spacy download en_core_web_sm
+sentence-transformers>=2.2.0
+faiss-cpu>=1.7.4
+mlflow>=2.5.0
+openai>=1.0.0
+fastapi>=0.100.0
+uvicorn>=0.23.0
+torch>=2.0.0
+reportlab>=4.0.0

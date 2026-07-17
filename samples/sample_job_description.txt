@@ -1,0 +1,14 @@
+Software Engineer
+
+Required Skills:
+- Python
+- SQL
+- Machine Learning
+
+Preferred Skills:
+- AWS
+- Docker
+- FastAPi
+
+Experience:
+- 3+ years experience required
